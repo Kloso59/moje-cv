@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Maciej Osioł</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="cv-header">
+    <h1 id="cv-name">Maciej Osioł</h1>
+    <p class="contact-info">
+      <span>Telefon: <a id="cv-phone" href="tel:+48123456789">+48 123 456 789</a></span>
+      <span class="separator" aria-hidden="true">|</span>
+      <span>E-mail: <a id="cv-email" href="mailto:maciek.osiol@mail.com">maciek.osiol@mail.com</a></span>
+    </p>
+    <div class="actions">
+      <button type="button" id="theme-toggle" aria-pressed="false">Motyw jasny ☀️</button>
+      <button type="button" id="toggle" aria-expanded="false" aria-controls="details">Pokaż dodatkowe informacje</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="details" hidden>
+      <h2 id="details-title">Dodatkowe informacje</h2>
+      <ul id="details-list"></ul>
+    </section>
+
+    <p id="status" role="status" aria-live="polite">Ładowanie danych CV...</p>
+    <div id="content"></div>
+  </main>
+</body>
+</html>
