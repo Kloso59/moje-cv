@@ -5,13 +5,13 @@
 body {
   font-family: system-ui, -apple-system, sans-serif;
   margin: 0;
-  background-color: #f4f6f8;
-  color: #1e293b;
+  background-color: #f5f5f4;
+  color: #1c1917;
   line-height: 1.6;
 }
 
 header {
-  background-color: #1e3a5f;
+  background-color: #1f2933;
   color: #ffffff;
   padding: 1.5rem 1rem;
   text-align: center;
@@ -27,7 +27,7 @@ header p {
 }
 
 header a {
-  color: #bae6fd;
+  color: #6ee7b7;
 }
 
 main {
@@ -37,7 +37,7 @@ main {
 
 section {
   background-color: #ffffff;
-  border: 1px solid #cbd5e1;
+  border: 1px solid #d6d3d1;
   border-radius: 8px;
   padding: 1.25rem;
   margin-bottom: 1.25rem;
@@ -45,8 +45,8 @@ section {
 
 section h2 {
   margin-top: 0;
-  color: #1e3a5f;
-  border-bottom: 2px solid #0284c7;
+  color: #1f2933;
+  border-bottom: 2px solid #059669;
   padding-bottom: 0.3rem;
 }
 
@@ -70,15 +70,15 @@ li {
 
 .skills li {
   flex: 1 1 240px;
-  background-color: #f1f5f9;
-  border: 1px solid #cbd5e1;
+  background-color: #ecfdf5;
+  border: 1px solid #a7f3d0;
   border-radius: 6px;
   padding: 0.75rem;
   margin-bottom: 0;
 }
 
 a {
-  color: #0284c7;
+  color: #059669;
 }
 
 @media (max-width: 600px) {
