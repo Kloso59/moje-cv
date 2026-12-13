@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  background-color: #f5f5f4;
+  color: #1c1917;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #1f2933;
+  color: #ffffff;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 0.4rem;
+  font-size: 1.8rem;
+}
+
+header p {
+  margin: 0;
+}
+
+header a {
+  color: #6ee7b7;
+}
+
+.actions {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+button {
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid #6ee7b7;
+  background-color: #059669;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #047857;
+}
+
+main {
+  width: min(900px, 92%);
+  margin: 2rem auto;
+}
+
+section {
+  background-color: #ffffff;
+  border: 1px solid #d6d3d1;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+section h2 {
+  margin-top: 0;
+  color: #1f2933;
+  border-bottom: 2px solid #059669;
+  padding-bottom: 0.3rem;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding-left: 1.3rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+.skills {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.skills li {
+  flex: 1 1 240px;
+  background-color: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 6px;
+  padding: 0.75rem;
+  margin-bottom: 0;
+}
+
+a {
+  color: #059669;
+}
+
+body.dark-theme {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+body.dark-theme header {
+  background-color: #090d16;
+}
+
+body.dark-theme section {
+  background-color: #1f2937;
+  border-color: #374151;
+}
+
+body.dark-theme section h2 {
+  color: #f9fafb;
+  border-bottom-color: #34d399;
+}
+
+body.dark-theme .skills li {
+  background-color: #111827;
+  border-color: #047857;
+}
+
+body.dark-theme a {
+  color: #6ee7b7;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.45rem;
+  }
+
+  section {
+    padding: 1rem;
+  }
+}
