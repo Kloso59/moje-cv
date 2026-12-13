@@ -1,0 +1,61 @@
+{
+  "name": "Maciej Osioł",
+  "phone": "+48 123 456 789",
+  "email": "maciek.osiol@mail.com",
+  "details": {
+    "title": "Dodatkowe informacje",
+    "items": [
+      "Student drugiego roku informatyki (studia niestacjonarne) oraz absolwent technikum informatycznego.",
+      "Nastawienie na praktyczną pracę w zespołach projektowych, administrację systemami i rozwój aplikacji webowych."
+    ]
+  },
+  "sections": [
+    {
+      "id": "wyksztalcenie",
+      "title": "Wykształcenie",
+      "type": "ul",
+      "items": [
+        "Technikum Informatyczno-Ekonomiczne nr 9 w Olsztynie - tytuł zawodowy: Technik informatyk (2020-2025)",
+        "Akademia Finansów i Biznesu Vistula Filia w Olsztynie - studia pierwszego stopnia, kierunek: Informatyka (2025-obecnie)"
+      ]
+    },
+    {
+      "id": "kwalifikacje",
+      "title": "Kwalifikacje zawodowe",
+      "type": "ul",
+      "items": [
+        "INF.02 - Administracja i eksploatacja systemów komputerowych, urządzeń peryferyjnych i lokalnych sieci komputerowych",
+        "INF.03 - Tworzenie i administrowanie stronami i aplikacjami internetowymi oraz bazami danych"
+      ]
+    },
+    {
+      "id": "doswiadczenie",
+      "title": "Doświadczenie",
+      "type": "ol",
+      "items": [
+        "Praktyki zawodowe (maj-czerwiec 2026) - realizacja zadania inżynierskiego związanego z pamięcią masową oraz opracowanie dokumentacji technicznej dotyczącej optymalizacji systemu operacyjnego i bezpieczeństwa danych użytkowników.",
+        "Instruktor - McDonald's (2025-obecnie) - wdrażanie i szkolenie nowych pracowników na stanowiskach, dbanie o standardy jakości, procedury BHP oraz pracę zespołową podczas zmian."
+      ]
+    },
+    {
+      "id": "umiejetnosci",
+      "title": "Umiejętności",
+      "type": "ul",
+      "isSkills": true,
+      "items": [
+        "Języki programowania i web development: HTML5, CSS, JavaScript, PHP, C++, Java.",
+        "Bazy danych: projektowanie i zapytania SQL (SSMS, phpMyAdmin).",
+        "Systemy i sieci: administracja systemami Windows Server i Ubuntu Linux, konfiguracja lokalnych sieci komputerowych oraz urządzeń peryferyjnych.",
+        "Języki obce: język angielski - poziom średnio zaawansowany (B1/B2)."
+      ]
+    },
+    {
+      "id": "kontakt",
+      "title": "Kontakt i materiały",
+      "type": "link",
+      "textBefore": "Więcej informacji o uczelni znajdziesz na stronie ",
+      "linkText": "Akademii Finansów i Biznesu Vistula",
+      "linkUrl": "https://www.vistula.edu.pl"
+    }
+  ]
+}
